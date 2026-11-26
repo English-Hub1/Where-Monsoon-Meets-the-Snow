@@ -7,8 +7,8 @@ permissions:
   contents: write    # Grants write permission to publish Releases
 
 env:
-  PART1_TXT: "Audiobooks/The Architect's Labyrinth Audiobook-part 1.txt"
-  PART2_TXT: "Audiobooks/The Architect's Labyrinth Audiobook-part 2.txt"
+  PART1_TXT: "Audiobooks/Where Monsoon Meets the Snow Audiobook-part 1.txt"
+  PART2_TXT: "Audiobooks/Where Monsoon Meets the Snow Audiobook-part 2.txt"
   VOICE: af_heart
   SPEED: "0.85"
   BITRATE: "128k"
